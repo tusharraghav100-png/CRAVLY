@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CRAVYLY — Food, delivered fresh</title>
+<style>
+:root{--orange:#ff6b35;--cream:#fff8f0;--ink:#292522;--muted:#77716b;--line:#f0e5da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:white;padding:12px;z-index:9}
+header{position:sticky;top:0;background:#fff8f0ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+.nav{max-width:1120px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:1.4rem;font-weight:900;letter-spacing:-1px}.brand b{display:inline-grid;place-items:center;background:var(--orange);color:white;border-radius:12px;width:36px;height:36px;margin-right:8px}
+.links{display:flex;gap:25px;color:#625b54;font-weight:650}.links a:hover{color:var(--orange)}
+.btn{display:inline-block;background:var(--orange);color:white;border:0;border-radius:30px;padding:13px 20px;font-weight:800;cursor:pointer;transition:.2s}.btn:hover{background:#e95522;transform:translateY(-2px)}
+.hero{max-width:1120px;margin:auto;padding:68px 22px;display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+.tag{display:inline-block;background:#ffeadf;color:#df5527;padding:9px 14px;border-radius:30px;font-size:.8rem;font-weight:850;letter-spacing:1px}
+h1{font-size:clamp(2.8rem,6vw,4.8rem);line-height:1.02;letter-spacing:-3px;margin:20px 0}.hero h1 span{color:var(--orange)}
+.hero p{font-size:1.08rem;line-height:1.7;color:var(--muted);max-width:490px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.secondary{background:white;color:var(--ink);border:1px solid var(--line)}
+.art{min-height:360px;border-radius:32px;background:linear-gradient(140deg,#ffd4a8,#ff8054);display:grid;place-items:center;position:relative;overflow:hidden}
+.plate{width:245px;height:245px;border:12px solid white;border-radius:50%;background:#fff8ed;display:grid;place-items:center;font-size:125px;box-shadow:0 20px 45px #87381f44;animation:bob 4s ease-in-out infinite}
+.float{position:absolute;background:white;border-radius:15px;padding:12px 15px;font-weight:800;box-shadow:0 10px 30px #87381f20}.float small{display:block;color:var(--muted);font-weight:500}.one{top:35px;left:18px}.two{bottom:35px;right:18px}
+@keyframes bob{50%{transform:translateY(-12px) rotate(-5deg)}}
+.perks{background:white;border-block:1px solid var(--line);padding:17px 22px;display:flex;justify-content:center;gap:50px;flex-wrap:wrap;color:#6f665e;font-weight:700}
+section{max-width:1120px;margin:auto;padding:65px 22px}.eyebrow{color:var(--orange);font-size:.78rem;font-weight:900;letter-spacing:1.5px;text-transform:uppercase}
+.heading{font-size:clamp(1.9rem,3.5vw,2.6rem);letter-spacing:-1px;margin:8px 0 26px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}.card{background:white;border:1px solid var(--line);border-radius:21px;overflow:hidden;transition:.2s}.card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #452b1815}
+.food{height:175px;display:grid;place-items:center;font-size:85px;background:linear-gradient(135deg,#ffe4d0,#fff1df)}.card:nth-child(2) .food{background:linear-gradient(135deg,#ffe8b5,#fff4d9)}.card:nth-child(3) .food{background:linear-gradient(135deg,#f6d8c9,#fff0e6)}.card:nth-child(4) .food{background:linear-gradient(135deg,#e9e6c7,#fff8dd)}.card:nth-child(5) .food{background:linear-gradient(135deg,#f6d9e2,#fff0f3)}.card:nth-child(6) .food{background:linear-gradient(135deg,#d8e9df,#f0fff4)}
+.details{padding:17px}.details h3{margin:0}.details p{color:var(--muted);font-size:.9rem;margin:8px 0 14px}.price{display:flex;justify-content:space-between;font-weight:850}.price span{color:var(--orange)}
+.promo{max-width:1076px;margin:0 auto;padding:0 22px}.banner{background:#2b2825;color:white;border-radius:24px;padding:29px;display:flex;justify-content:space-between;align-items:center;gap:20px}.banner p{color:#d5c9c0;margin-bottom:0}
+.places .card{padding:20px;display:flex;align-items:center;gap:15px}.placeicon{width:65px;height:65px;flex:none;border-radius:17px;background:#fff0e5;display:grid;place-items:center;font-size:34px}.places p{margin:6px 0 0;color:var(--muted);font-size:.88rem}
+.chips{display:flex;flex-wrap:wrap;gap:12px}.chip{background:white;border:1px solid var(--line);padding:12px 17px;border-radius:25px;font-weight:750;cursor:pointer}.chip.active,.chip:hover{background:var(--orange);color:white;border-color:var(--orange)}
+.contact{background:white;border:1px solid var(--line);border-radius:24px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact p{color:var(--muted);line-height:1.7}.contact form{display:grid;gap:12px}.contact label{font-weight:750;font-size:.9rem}.contact input,.contact textarea{width:100%;padding:13px;border:1px solid #e8ddd3;border-radius:11px;font:inherit}.contact input:focus,.contact textarea:focus{outline:2px solid #ffb18f}
+footer{background:#292522;color:white;margin-top:45px}.foot{max-width:1120px;margin:auto;padding:40px 22px;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot p{color:#c8beb6;max-width:530px;line-height:1.6}.footnav{display:flex;gap:18px;flex-wrap:wrap}.copy{text-align:center;border-top:1px solid #49433e;padding:17px;color:#aaa098;font-size:.85rem}
+@media(max-width:780px){.nav{flex-wrap:wrap}.links{order:3;width:100%;justify-content:center;flex-wrap:wrap;gap:16px}.hero{grid-template-columns:1fr;padding-top:45px}.grid{grid-template-columns:repeat(2,1fr)}.contact{grid-template-columns:1fr}}
+@media(max-width:520px){.nav{padding:13px 17px}.links{font-size:.85rem;gap:12px}.hero{padding:38px 17px;gap:25px}.art{min-height:270px}.plate{width:190px;height:190px;font-size:95px}.perks{gap:15px;font-size:.82rem}section{padding:48px 17px}.grid{grid-template-columns:1fr}.banner{align-items:flex-start;flex-direction:column}.contact{padding:20px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="nav">
+<a class="brand" href="#"><b>✦</b>CRAVYLY</a>
+<nav class="links" aria-label="Main navigation"><a href="#menu">Menu</a><a href="#restaurants">Restaurants</a><a href="#categories">Categories</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#menu">Order now →</a>
+</div></header>
+<main id="main">
+<div class="hero"><div><span class="tag">✦ FRESH, FAST & FULL OF FLAVOUR</span><h1>Your cravings,<br><span>delivered fresh.</span></h1>
+<p>Discover neighbourhood favourites, explore delicious bites, and get your next meal delivered right to your door.</p>
+<div class="actions"><a class="btn" href="#menu">Explore the menu →</a><a class="btn secondary" href="#restaurants">Find restaurants</a></div>
+<p>⭐ <strong>4.8/5</strong> average food happiness &nbsp; · &nbsp; 🚴 Quick local delivery</p></div>
+<div class="art"><div class="float one">🔥 Trending today<small>Double cheese burger</small></div><div class="plate">🍔</div><div class="float two">⭐ 4.9 rated<small>Loved by foodies</small></div></div></div>
+<div class="perks"><span>🥬 Fresh ingredients</span><span>⚡ Quick delivery</span><span>🍽️ Local favourites</span><span>💛 Made for cravings</span></div>
+<section id="menu"><div class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</div><h2 class="heading">Today’s crowd favourites</h2>
+<div class="grid">
+<article class="card"><div class="food">🍕</div><div class="details"><h3>Classic Margherita</h3><p>Cheesy, herby and baked until golden.</p><div class="price"><span>₹249</span><small>★ 4.8 · 25 min</small></div></div></article>
+<article class="card"><div class="food">🍔</div><div class="details"><h3>Smash Burger</h3><p>Juicy patty, crisp lettuce, house sauce.</p><div class="price"><span>₹199</span><small>★ 4.9 · 20 min</small></div></div></article>
+<article class="card"><div class="food">🍛</div><div class="details"><h3>Hyderabadi Biryani</h3><p>Fragrant rice layered with rich spices.</p><div class="price"><span>₹279</span><small>★ 4.9 · 30 min</small></div></div></article>
+<article class="card"><div class="food">🥡</div><div class="details"><h3>Chilli Garlic Noodles</h3><p>Wok-tossed noodles with a spicy kick.</p><div class="price"><span>₹179</span><small>★ 4.7 · 20 min</small></div></div></article>
+<article class="card"><div class="food">🍫</div><div class="details"><h3>Chocolate Brownie</h3><p>Warm, fudgy and unapologetically rich.</p><div class="price"><span>₹119</span><small>★ 4.8 · 15 min</small></div></div></article>
+<article class="card"><div class="food">🍣</div><div class="details"><h3>Veggie Sushi Roll</h3><p>Fresh, colourful bites with sesame.</p><div class="price"><span>₹229</span><small>★ 4.6 · 30 min</small></div></div></article>
+</div></section>
+<div class="promo"><div class="banner"><div><h2>Something delicious is waiting 🎉</h2><p>Get 10% off your first order with code <strong>CRAVE10</strong>.</p></div><a class="btn" href="#menu">Grab the offer →</a></div></div>
+<section id="restaurants" class="places"><div class="eyebrow">AROUND YOUR NEIGHBOURHOOD</div><h2 class="heading">Local spots worth knowing</h2><div class="grid">
+<article class="card"><div class="placeicon">🍽️</div><div><h3>The Corner Kitchen</h3><p>Comfort food · 2.1 km · 25 min</p></div></article>
+<article class="card"><div class="placeicon">☕</div><div><h3>Daily Grind Café</h3><p>Coffee & desserts · 3.4 km · 20 min</p></div></article>
+<article class="card"><div class="placeicon">🥘</div><div><h3>Spice Route Dhaba</h3><p>North Indian · 4 km · 30 min</p></div></article>
+</div></section>
+<section id="categories"><div class="eyebrow">FIND WHAT YOU FEEL LIKE</div><h2 class="heading">Browse by craving</h2><div class="chips"><button class="chip active">🍕 Everything</button><button class="chip">🍔 Burgers</button><button class="chip">🍝 Italian</button><button class="chip">🍛 Indian</button><button class="chip">🥡 Chinese</button><button class="chip">🍰 Desserts</button><button class="chip">🥗 Vegetarian</button></div></section>
+<section id="contact"><div><div class="eyebrow">WE’RE LISTENING</div><h2 class="heading">Have a question?<br>Let’s talk food.</h2><p>Need help with an order or want to tell us about your experience? Send us a message.</p><p>📩 hello@cravyly.example<br>🕘 Everyday, 9 AM – 11 PM</p></div>
+<form onsubmit="event.preventDefault();document.getElementById('note').textContent='Thanks! Your demo message has been received.'"><div><label for="name">Your name</label><input id="name" required placeholder="Your name"></div><div><label for="email">Email address</label><input id="email" type="email" required placeholder="you@example.com"></div><div><label for="message">Your message</label><textarea id="message" rows="4" required placeholder="Tell us what’s on your mind…"></textarea></div><button class="btn">Send message →</button><small id="note" aria-live="polite"></small></form></section>
+</main>
+<footer><div class="foot"><div><a class="brand" href="#"><b>✦</b>CRAVYLY</a><p>Your cravings, our priority. Discover neighbourhood favourites, find something delicious, and make every meal a little more special.</p></div><div><strong>Explore</strong><p class="footnav"><a href="#menu">Menu</a><a href="#restaurants">Restaurants</a><a href="#categories">Categories</a><a href="#contact">Contact</a></p></div></div><div class="copy">© 2026 CRAVYLY · Student website concept. Menu, prices and restaurants are illustrative.</div></footer>
+<script>document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active')}));</script>
+</body></html>
