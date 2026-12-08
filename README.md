@@ -52,6 +52,25 @@ No additional installation is required.
 
 This project was developed as part of a Web Development Lab capstone project to practice HTML, CSS, responsive web design, semantic elements, Flexbox, and CSS Grid.
 
+
+Files
+- index.html — semantic page structure
+- style.css — layout, styling, animations, and responsive breakpoints
+- script.js — category filtering and contact-form demo feedback
+Features
+- Responsive navigation and hero section
+- Featured food cards and restaurant cards
+- Category filters
+- Contact form with browser validation and demo confirmation
+- CSS hover effects and hero animation
+Breakpoints
+- Tablet: 780px
+- Mobile: 520px
+Run locally
+Open index.html in a browser. No build tools or dependencies are required.
+
+This is a front-end student project. Orders and contact messages are demonstrations only; no backend is connected.
+
 ## 👨‍💻 Author
 
 **Tushar Raghav**
